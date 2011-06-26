@@ -16,7 +16,7 @@ You can customize the templates that is used in the upload control via the
         fileTemplate: '<some markup>'
     });
 
-If you change the templates and the CSS names you must change the classes option names. 
+If you change the templates and the CSS names you must change the class names option. 
 
 ### template
 If you want the template to be in the markup you can create a script-tag and put the markup there, then you can load the markup via JavaScript. Example:
@@ -54,7 +54,7 @@ The default fileTemplate is:
                       '<span class="qq-upload-failed-text">Failed</span>' +
                    '</li>'
 
-## CSS naming and classes
+## CSS class names
 To change the naming of the classes that is used in the templates you must change the classes option:
 
     var fileUploader = new qq.FileUploader({
