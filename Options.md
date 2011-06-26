@@ -55,7 +55,7 @@ The default fileTemplate is:
                    '</li>'
 
 ## CSS class names
-To change the naming of the classes that is used in the templates you must change the classes option:
+To change the naming of the classes that is used in the templates:
 
     var fileUploader = new qq.FileUploader({
         classes: {
