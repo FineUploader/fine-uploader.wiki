@@ -1,5 +1,5 @@
 Welcome to the file-uploader wiki!
 
-* Getting started
+* [Getting started](https://github.com/valums/file-uploader)
 * [[Options]]
 * [[Server side]]
