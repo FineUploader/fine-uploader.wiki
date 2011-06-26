@@ -9,7 +9,7 @@ If you don't want the user to be able to select more than one file, you can chan
 
 ## Templates
 You can customize the templates that is used in the upload control via the
-`template` and `fileTemplate` options. 
+`template` and `fileTemplate` options: 
 
     var fileUploader = new qq.FileUploader({
         template: '<some markup>',
