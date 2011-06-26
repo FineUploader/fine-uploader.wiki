@@ -6,18 +6,18 @@ If you don't want the user to be able to select more than one file, you can chan
     });
 
 ## Template for upload control
-You can customize the templates that is used in the upload control via
-`template` and `fileTemplate`. 
+You can customize the templates that is used in the upload control via the
+`template` and `fileTemplate` options. 
 
     var fileUploader = new qq.FileUploader({
         template: '<some markup>',
         fileTemplate: '<some markup>'
     });
 
-Remember to change the classes option if you want to change the CSS class names.
+If you change the templates and the CSS names you must change the classes option names. 
 
 ### template
-If you want the template to be in the markup you can create a script-tag and put the content there, then you can load the content via JavaScript. Example:
+If you want the template to be in the markup you can create a script-tag and put the markup there, then you can load the markup via JavaScript. Example:
 
 Markup: 
 
