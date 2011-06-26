@@ -39,4 +39,27 @@ The default template is:
 Remember to change the classes option if you want to change the CSS class names.
 
 ## CSS naming and classes
+To change the naming of the classes that is used in the templates you must change the classes option:
+
+    var fileUploader = new qq.FileUploader({
+        classes: {
+                       button: 'my-button', 
+                       ...
+                }
+    });
+
+The classes that you must include in you classes option are:
+
+* button
+* drop
+* dropActive
+* list
+* file
+* spinner
+* size
+* cancel
+* success
+* fail
+
+Please see the source code for more information
 
