@@ -1,4 +1,4 @@
-There are a lot more stuff than what’s describe below, please see source code for more options.
+There are a lot more stuff than what’s describe below, please see the source code for more options.
 
 ## Multi-select or single-select
 If you don't want the user to be able to select more than one file, you can change the dialog mode to single select by setting the `multiple` option to false:
