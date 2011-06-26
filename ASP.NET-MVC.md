@@ -1,3 +1,5 @@
+One way of handling the upload:
+
     public class UploadController : Controller
     {
         [HttpPost]
