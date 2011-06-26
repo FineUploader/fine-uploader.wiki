@@ -10,9 +10,13 @@ You can customize the templates that is used in the upload control via
 `template` and `fileTemplate`. 
 
     var fileUploader = new qq.FileUploader({
-        template: '<some markup>'
+        template: '<some markup>',
+        fileTemplate: '<some markup>'
     });
 
+Remember to change the classes option if you want to change the CSS class names.
+
+### template
 If you want the template to be in the markup you can create a script-tag and put the content there, then you can load the content via JavaScript. Example:
 
 Markup: 
@@ -36,7 +40,17 @@ The default template is:
                   '<ul class="qq-upload-list"></ul>' +
               '</div>'
 
-Remember to change the classes option if you want to change the CSS class names.
+### fileTemplate
+
+The default fileTemplate is:
+
+    fileTemplate: '<li>' +
+                      '<span class="qq-upload-file"></span>' +
+                      '<span class="qq-upload-spinner"></span>' +
+                      '<span class="qq-upload-size"></span>' +
+                      '<a class="qq-upload-cancel" href="#">Cancel</a>' +
+                      '<span class="qq-upload-failed-text">Failed</span>' +
+                   '</li>'
 
 ## CSS naming and classes
 To change the naming of the classes that is used in the templates you must change the classes option:
