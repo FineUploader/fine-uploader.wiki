@@ -1,4 +1,4 @@
-##2.0##
+##2.0 - September 13, 2012##
 [download](https://github.com/downloads/valums/file-uploader/2.0.zip)  
 [branch](https://github.com/valums/file-uploader/tree/2.0)
 ###### Changes ######
