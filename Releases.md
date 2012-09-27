@@ -1,6 +1,6 @@
 ##2.0 - September 13, 2012##
 [download](https://github.com/downloads/valums/file-uploader/2.0.zip)  
-[readme](https://github.com/valums/file-uploader/blob/2.0/readme.md)
+[readme](https://github.com/valums/file-uploader/blob/2.0/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/2.0)
 
 ###### Changes ######
