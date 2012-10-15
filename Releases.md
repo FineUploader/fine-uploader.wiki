@@ -1,3 +1,13 @@
+##2.1.1 - October 15, 2012##
+[download](https://github.com/downloads/valums/file-uploader/2.1.1.zip)  
+[readme](https://github.com/valums/file-uploader/blob/2.1.1/readme.md)      
+[branch](https://github.com/valums/file-uploader/tree/2.1.1)
+
+###### Changes ######
+This is merely a patch release to fix [this issue](https://github.com/valums/file-uploader/issues/402) discovered in 2.1.  
+
+---
+
 ##2.1 - October 13, 2012##
 [download](https://github.com/downloads/valums/file-uploader/2.1.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1/readme.md)      
