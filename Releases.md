@@ -5,6 +5,7 @@
 
 ###### Changes ######
 A few minor bugfixes and adjustments since 2.1.1.  See the readme for details.  3.0 is the next scheduled release.
+
 ---
 
 ##2.1.1 - October 15, 2012##
