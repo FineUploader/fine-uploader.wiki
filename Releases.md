@@ -1,3 +1,12 @@
+##2.1.2 - October 25, 2012##
+[download](https://github.com/downloads/valums/file-uploader/2.1.2.zip)  
+[readme](https://github.com/valums/file-uploader/blob/2.1.2/readme.md)      
+[branch](https://github.com/valums/file-uploader/tree/2.1.2)
+
+###### Changes ######
+A few minor bugfixes and adjustments since 2.1.1.  See the readme for details.  3.0 is the next scheduled release.
+---
+
 ##2.1.1 - October 15, 2012##
 [download](https://github.com/downloads/valums/file-uploader/2.1.1.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1.1/readme.md)      
