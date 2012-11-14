@@ -1,6 +1,6 @@
 ## The server-side code should consist of two parts.
 
-1. For IE6-8, Opera, older versions of other browsers you get the file as
+1. For IE7-9, or very old versions of other browsers you get the file as
 you normally do with regular form-base uploads.
 2. For browsers which upload file with progress bar, you will need to get the raw
 post data and write it to the file.
