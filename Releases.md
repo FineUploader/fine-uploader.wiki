@@ -1,3 +1,18 @@
+##3.0 - November 16, 2012##
+* [Download No-Dependency Fine Uploader](https://github.com/downloads/valums/file-uploader/fineuploader-3.0.zip)  
+* [Download jQuery Plug-in Fine Uploader](https://github.com/downloads/valums/file-uploader/fineuploader.jquery-3.0.zip)  
+
+[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/master)
+
+* If you do not use jQuery, download only the no-dependency zip.  If you only plan on using FineUploaderBasic, you can omit the css and images from the zip as well.  
+* If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
+
+###### Changes ######
+Major refactoring and many new features since 2.1.2.  See the ["upgrading"](https://github.com/valums/file-uploader#upgrading-from-212) section for specifics.
+
+---
+
 ##2.1.2 - October 25, 2012##
 [download](https://github.com/downloads/valums/file-uploader/2.1.2.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1.2/readme.md)      
