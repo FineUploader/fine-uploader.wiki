@@ -1,6 +1,6 @@
 ##3.0 - November 16, 2012##
-* [Download No-Dependency Fine Uploader](https://github.com/downloads/valums/file-uploader/fineuploader-3.0.zip)  
-* [Download jQuery Plug-in Fine Uploader](https://github.com/downloads/valums/file-uploader/fineuploader.jquery-3.0.zip)  
+* [Download No-Dependency Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader-3.0.zip)  
+* [Download jQuery Plug-in Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader.jquery-3.0.zip)  
 
 [readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/master)
@@ -14,7 +14,7 @@ Major refactoring and many new features since 2.1.2.  See the ["upgrading"](http
 ---
 
 ##2.1.2 - October 25, 2012##
-[download](https://github.com/downloads/valums/file-uploader/2.1.2.zip)  
+[download](https://github.com/valums/file-uploader/raw/downloads/2.1.2.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1.2/readme.md)      
 [branch](https://github.com/valums/file-uploader/tree/2.1.2)
 
@@ -24,7 +24,7 @@ A few minor bugfixes and adjustments since 2.1.1.  See the readme for details.  
 ---
 
 ##2.1.1 - October 15, 2012##
-[download](https://github.com/downloads/valums/file-uploader/2.1.1.zip)  
+[download](https://github.com/valums/file-uploader/raw/downloads/2.1.1.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1.1/readme.md)      
 [branch](https://github.com/valums/file-uploader/tree/2.1.1)
 
@@ -34,7 +34,7 @@ This is merely a patch release to fix [this issue](https://github.com/valums/fil
 ---
 
 ##2.1 - October 13, 2012##
-[download](https://github.com/downloads/valums/file-uploader/2.1.zip)  
+[download](https://github.com/valums/file-uploader/raw/downloads/2.1.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.1/readme.md)      
 [branch](https://github.com/valums/file-uploader/tree/2.1)
 
@@ -45,7 +45,7 @@ For those upgrading from 2.0, see the [list of notable and possibly breaking cha
 
 <br/>
 ##2.0 - September 13, 2012##
-[download](https://github.com/downloads/valums/file-uploader/2.0.zip)  
+[download](https://github.com/valums/file-uploader/raw/downloads/2.0.zip)  
 [readme](https://github.com/valums/file-uploader/blob/2.0/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/2.0)
 
