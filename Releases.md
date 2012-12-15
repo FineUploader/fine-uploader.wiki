@@ -1,9 +1,24 @@
+##3.1 - December 14, 2012##
+* [Download No-Dependency Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader-3.1.zip)  
+* [Download jQuery Plug-in Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader.jquery-3.1.zip)  
+
+[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/master)
+
+* If you do not use jQuery, download only the no-dependency zip.  If you only plan on using FineUploaderBasic, you can omit the css and images from the zip as well.  
+* If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
+
+###### Changes ######
+Please read the [blog post on Fine Uploader 3.1](http://blog.fineuploader.com/2012/12/fine-uploader-31.html).
+
+---
+
 ##3.0 - November 16, 2012##
 * [Download No-Dependency Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader-3.0.zip)  
 * [Download jQuery Plug-in Fine Uploader](https://github.com/valums/file-uploader/raw/downloads/fineuploader.jquery-3.0.zip)  
 
-[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
-[branch](https://github.com/valums/file-uploader/tree/master)
+[readme](https://github.com/valums/file-uploader/blob/3.0/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/3.0)
 
 * If you do not use jQuery, download only the no-dependency zip.  If you only plan on using FineUploaderBasic, you can omit the css and images from the zip as well.  
 * If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
