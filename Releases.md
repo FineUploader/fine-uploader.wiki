@@ -9,7 +9,7 @@
 * If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
 
 ###### Changes ######
-Hotfix to address issue #539 discovered in 3.1.
+Hotfix to address issue [#539](https://github.com/valums/file-uploader/issues/539) discovered in 3.1.
 
 ---
 
