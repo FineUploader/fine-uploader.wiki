@@ -1,5 +1,5 @@
 ###Fine Uploader may be downloaded as a zip file after submitting a one-time contribution of only 9 USD.###
-####Your contribution helps development, maintenance, and support continue.####
+####Your contribution helps development, maintenance, and support to continue.####
 
 ##3.1.1 - December 17, 2012##
 * [Buy No-Dependency Fine Uploader](http://pul.ly/b/48614)  
