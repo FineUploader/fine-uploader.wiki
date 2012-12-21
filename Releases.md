@@ -2,8 +2,8 @@
 ####Your contribution ensures development, maintenance, and support continue.####
 
 ##3.1.1 - December 17, 2012##
-* [Buy No-Dependency Fine Uploader](http://pul.ly/b/48614)  
-* [Buy jQuery Plug-in Fine Uploader](http://pul.ly/b/48611)  
+* [Download No-Dependency Fine Uploader](http://pul.ly/b/48614)  
+* [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/48611)  
 
 [readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/master)
@@ -17,8 +17,8 @@ Hotfix to address issue [#539](https://github.com/valums/file-uploader/issues/53
 ---
 
 ##3.1 - December 15, 2012##
-* [Buy No-Dependency Fine Uploader](http://pul.ly/b/48626)  
-* [Buy jQuery Plug-in Fine Uploader](http://pul.ly/b/48623)  
+* [Download No-Dependency Fine Uploader](http://pul.ly/b/48626)  
+* [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/48623)  
 
 [readme](https://github.com/valums/file-uploader/blob/3.1/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/3.1)
@@ -32,8 +32,8 @@ Please read the [blog post on Fine Uploader 3.1](http://blog.fineuploader.com/20
 ---
 
 ##3.0 - November 16, 2012##
-* [Buy No-Dependency Fine Uploader](http://pul.ly/b/48632)  
-* [Buy jQuery Plug-in Fine Uploader](http://pul.ly/b/48629)  
+* [Download No-Dependency Fine Uploader](http://pul.ly/b/48632)  
+* [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/48629)  
 
 [readme](https://github.com/valums/file-uploader/blob/3.0/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/3.0)
