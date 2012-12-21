@@ -1,4 +1,4 @@
-###All recent versions may be downloaded as a zip file after submitting a one-time contribution of only 9 USD.###
+###Fine Uploader may be downloaded as a zip file after submitting a one-time contribution of only 9 USD.###
 ####Your contribution helps Fine Uploader development, maintenance, and support continue.####
 
 ##3.1.1 - December 17, 2012##
