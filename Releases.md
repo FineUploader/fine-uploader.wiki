@@ -1,4 +1,4 @@
-###Fine Uploader may be downloaded as a zip file after submitting a one-time contribution of only 9 USD.###
+###A combined javascript file, the css file, and all required image files may be downloaded here after submitting a one-time contribution of only 9 USD.###
 ####Your contribution ensures development, maintenance, and support continue.####
 
 ##3.1.1 - December 17, 2012##
