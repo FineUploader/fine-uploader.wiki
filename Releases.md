@@ -1,4 +1,4 @@
-###A combined javascript file, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 9 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
+###A combined javascript file along with a minified version, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 9 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
 ####Your contribution ensures development, maintenance, and support continue.####
 
 ##3.1.1 - December 17, 2012##
