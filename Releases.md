@@ -1,12 +1,30 @@
-###A combined javascript file along with a minified version, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 9 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
-####Your contribution ensures development, maintenance, and support continue.####
+###A combined javascript file along with a minified version, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 15 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
+####Your contribution ensures development, maintenance, and support of this popular library continue.####
+
+##3.2 - January 13, 2012##
+* [Download No-Dependency Fine Uploader](http://pul.ly/b/51639)  
+* [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/51642)  
+
+[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/master)
+
+Please 
+
+* If you DO use jQuery, you only need the jQuery plug-in zip.
+* If you DO NOT use jQuery, download only the no-dependency zip.  
+* If you only plan on using FineUploaderBasic mode, you can omit the css and images from either zip as well.  
+
+###### Changes ######
+Please read the [blog post on Fine Uploader 3.2](http://blog.fineuploader.com/2013/01/fine-uploader-32.html).
+
+---
 
 ##3.1.1 - December 17, 2012##
 * [Download No-Dependency Fine Uploader](http://pul.ly/b/48614)  
 * [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/48611)  
 
-[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
-[branch](https://github.com/valums/file-uploader/tree/master)
+[readme](https://github.com/valums/file-uploader/blob/3.1.1/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/3.1.1)
 
 * If you do not use jQuery, download only the no-dependency zip.  If you only plan on using FineUploaderBasic, you can omit the css and images from the zip as well.  
 * If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
