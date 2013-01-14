@@ -1,5 +1,5 @@
 ###A combined javascript file along with a minified version, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 15 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
-####Your contribution ensures development, maintenance, and support of this popular library continue.####
+####Your contribution ensures development, maintenance, and support of this popular library continue.  See the FAQ in the readme for more details.####
 
 ##3.2 - January 13, 2012##
 * [Download No-Dependency Fine Uploader](http://pul.ly/b/51639)  
@@ -7,8 +7,6 @@
 
 [readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
 [branch](https://github.com/valums/file-uploader/tree/master)
-
-Please 
 
 * If you DO use jQuery, you only need the jQuery plug-in zip.
 * If you DO NOT use jQuery, download only the no-dependency zip.  
