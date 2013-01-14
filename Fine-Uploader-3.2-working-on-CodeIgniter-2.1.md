@@ -1,0 +1,1 @@
+Fine Uploader 3.2 working on CodeIgniter 2.1
