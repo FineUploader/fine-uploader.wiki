@@ -1,5 +1,8 @@
 ###A combined javascript file along with a minified version, the css file, and all required image files may be downloaded here after submitting a one-time contribution (per version) of only 15 USD.  Hotfixes for developers who have already left a contribution for a related version will be emailed upon request.###
-####Your contribution ensures development, maintenance, and support of this popular library continue.  See the FAQ in the readme for more details.####
+
+####Your contribution ensures development, maintenance, and support of this popular library continue.  See the [FAQ](https://github.com/valums/file-uploader#frequently-asked-questions-faq) in the readme for more details.####
+
+Note: Your contribution is valid for the version you elect to download only.  Email requests for alternate versions will not be honored.  Past contributions may not be used as "credit" for future releases.  Let's keep this simple, ok?
 
 ##3.2 - January 13, 2012##
 * [Download No-Dependency Fine Uploader](http://pul.ly/b/51639)  
