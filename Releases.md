@@ -15,7 +15,7 @@ Note: Your contribution is valid for the version you elect to download only.  Em
 * If you DO NOT use jQuery, download only the no-dependency zip.  
 * If you only plan on using FineUploaderBasic mode, you can omit the css and images from either zip as well.  
 
-###### Changes ######
+### Changes ###
 Please read the [blog post on Fine Uploader 3.2](http://blog.fineuploader.com/2013/01/fine-uploader-32.html).
 
 ---
