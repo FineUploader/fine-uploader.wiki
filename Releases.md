@@ -4,7 +4,7 @@
 
 Note: Your contribution is valid for the version you elect to download only.  Email requests for alternate versions will not be honored. 
 
-##3.2 - January 13, 2012##
+##3.2 - January 13, 2013##
 [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/51642)  
 [Download No-Dependency Fine Uploader](http://pul.ly/b/51639)  
 ### Notes ###
