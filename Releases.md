@@ -11,6 +11,7 @@ Note: Your contribution is valid for the version you elect to download only.  Em
 * If you DO use jQuery, you only need the jQuery plug-in zip.
 * If you DO NOT use jQuery, download only the no-dependency zip.  
 * If you only plan on using FineUploaderBasic mode, you can omit the css and images from either zip as well.  
+* If you are not interested in CORS/XSS support, you can ignore the iframe.xss.response.js file.  Do NOT ever explicitly import this file into your HTML document.  Read about the CORS feature in the blog for more details.
 
 ### Changes ###
 * Please read the [blog post on Fine Uploader 3.3](http://blog.fineuploader.com/2013/02/fine-uploader-33.html).
