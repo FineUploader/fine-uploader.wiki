@@ -4,6 +4,23 @@
 
 Note: Your contribution is valid for the version you elect to download only.  Email requests for alternate versions will not be honored. 
 
+##3.3 - February 21, 2013##
+[Download jQuery Plug-in Fine Uploader](http://pul.ly/b/56113)  
+[Download No-Dependency Fine Uploader](http://pul.ly/b/56115)  
+### Notes ###
+* If you DO use jQuery, you only need the jQuery plug-in zip.
+* If you DO NOT use jQuery, download only the no-dependency zip.  
+* If you only plan on using FineUploaderBasic mode, you can omit the css and images from either zip as well.  
+
+### Changes ###
+* Please read the [blog post on Fine Uploader 3.3](http://blog.fineuploader.com/2013/02/fine-uploader-33.html).
+
+### Additional Links ###
+[readme](https://github.com/valums/file-uploader/blob/3.3.0/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/3.3.0)
+
+---
+
 ##3.2 - January 13, 2013##
 [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/51642)  
 [Download No-Dependency Fine Uploader](http://pul.ly/b/51639)  
@@ -16,8 +33,8 @@ Note: Your contribution is valid for the version you elect to download only.  Em
 * Please read the [blog post on Fine Uploader 3.2](http://blog.fineuploader.com/2013/01/fine-uploader-32.html).
 
 ### Additional Links ###
-[readme](https://github.com/valums/file-uploader/blob/master/readme.md)     
-[branch](https://github.com/valums/file-uploader/tree/master)
+[readme](https://github.com/valums/file-uploader/blob/3.2.0/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/3.2.0)
 
 ---
 
