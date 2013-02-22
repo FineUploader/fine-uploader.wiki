@@ -57,8 +57,8 @@ Hotfix to address issue [#539](https://github.com/valums/file-uploader/issues/53
 * [Download No-Dependency Fine Uploader](http://pul.ly/b/48626)  
 * [Download jQuery Plug-in Fine Uploader](http://pul.ly/b/48623)  
 
-[readme](https://github.com/valums/file-uploader/blob/3.1/readme.md)     
-[branch](https://github.com/valums/file-uploader/tree/3.1)
+[readme](https://github.com/valums/file-uploader/blob/3.1.0/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/3.1.0)
 
 * If you do not use jQuery, download only the no-dependency zip.  If you only plan on using FineUploaderBasic, you can omit the css and images from the zip as well.  
 * If you DO use jQuery, only download the jQuery plug-in zip.  Again, if you only plan on using FineUploaderBasic mode, you can omit the css and image files.
@@ -103,8 +103,8 @@ This is merely a patch release to fix [this issue](https://github.com/valums/fil
 ---
 
 ##2.1 - October 13, 2012##
-[readme](https://github.com/valums/file-uploader/blob/2.1/readme.md)      
-[branch](https://github.com/valums/file-uploader/tree/2.1)
+[readme](https://github.com/valums/file-uploader/blob/2.1.0/readme.md)      
+[branch](https://github.com/valums/file-uploader/tree/2.1.0)
 
 ###### Changes ######
 For those upgrading from 2.0, see the [list of notable and possibly breaking changes](https://github.com/valums/file-uploader/tree/2.1#upgrading-from-fine-uploader-20).  A list of all issues and features completed can be seen in the [2.1 milestone issue tracker](https://github.com/valums/file-uploader/issues?milestone=2&state=closed).
@@ -113,8 +113,8 @@ For those upgrading from 2.0, see the [list of notable and possibly breaking cha
 
 <br/>
 ##2.0 - September 13, 2012##
-[readme](https://github.com/valums/file-uploader/blob/2.0/readme.md)     
-[branch](https://github.com/valums/file-uploader/tree/2.0)
+[readme](https://github.com/valums/file-uploader/blob/2.0.0/readme.md)     
+[branch](https://github.com/valums/file-uploader/tree/2.0.0)
 
 ###### Changes ######
 First official release after project handover.  See [milestone issues](https://github.com/valums/file-uploader/issues?milestone=1&page=1&state=closed). 
